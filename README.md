@@ -4,4 +4,4 @@ a brainfuck interpreter, written in c.
 download the source file then compile it with:
 `cc bfck.c -o bfck (or any other binary name)`
 # releases
-1. v1 of the compiler has been released
+1. v1 of the compiler has been added
